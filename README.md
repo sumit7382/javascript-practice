@@ -1,1 +1,1 @@
-# practicing js
+# activity using JS
